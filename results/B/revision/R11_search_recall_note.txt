@@ -1,0 +1,1 @@
+Recall check: OpenAlex title_and_abstract.search 'magnesium battery vanadium cathode', articles 2015-2026 -> 104 records (2026-12-05); 12 not in candidates.csv and possibly relevant (7 likely eligible). Title-only same string pre-2015: 7 records vs 44 for 2015-2026.

@@ -1,0 +1,31 @@
+{
+ "records": 679,
+ "same_key_rows_distinct_values": 32,
+ "same_key_groups": 16,
+ "exact_duplicate_rows": 0,
+ "publishers": {
+  "Elsevier": 35,
+  "Wiley": 18,
+  "American Chemical Society": 17,
+  "Electrochemical Society/IOP": 6,
+  "other": 4,
+  "Royal Society of Chemistry": 3,
+  "Springer": 2,
+  "MDPI": 1
+ },
+ "confidence": {
+  "medium": 57,
+  "high": 18,
+  "low": 11
+ },
+ "studies_with_figure_only_values": 85,
+ "studies_where_figure_only_mentions_control": 19,
+ "value_origin": {
+  "text": 645,
+  "table": 34
+ },
+ "years": [
+  2015,
+  2026
+ ]
+}

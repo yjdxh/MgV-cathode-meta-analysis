@@ -1,0 +1,95 @@
+{
+ "strategies": [
+  "conductive compositing",
+  "hydration / water content",
+  "metal-ion pre-intercalation",
+  "morphology / other",
+  "organic/polymer pillaring"
+ ],
+ "n_studies": {
+  "conductive compositing": 6,
+  "hydration / water content": 4,
+  "metal-ion pre-intercalation": 8,
+  "morphology / other": 5,
+  "organic/polymer pillaring": 8
+ },
+ "prob_rank1": {
+  "conductive compositing": 0.0,
+  "hydration / water content": 0.282,
+  "metal-ion pre-intercalation": 0.0,
+  "morphology / other": 0.0,
+  "organic/polymer pillaring": 0.717
+ },
+ "median_rank": {
+  "conductive compositing": 4.0,
+  "hydration / water content": 2.0,
+  "metal-ion pre-intercalation": 5.0,
+  "morphology / other": 3.0,
+  "organic/polymer pillaring": 1.0
+ },
+ "rank_95": {
+  "conductive compositing": [
+   3.0,
+   5.0
+  ],
+  "hydration / water content": [
+   1.0,
+   2.0
+  ],
+  "metal-ion pre-intercalation": [
+   3.0,
+   5.0
+  ],
+  "morphology / other": [
+   3.0,
+   5.0
+  ],
+  "organic/polymer pillaring": [
+   1.0,
+   2.0
+  ]
+ },
+ "polymer_vs_other_ratio_median_95CI": {
+  "conductive compositing": [
+   2.276902272937626,
+   1.4945853178210944,
+   3.4450464152052263
+  ],
+  "hydration / water content": [
+   1.1719473406194412,
+   0.6882331029233005,
+   2.1585203849546306
+  ],
+  "metal-ion pre-intercalation": [
+   2.7582278304621686,
+   1.7051894954608857,
+   4.576299013684952
+  ],
+  "morphology / other": [
+   2.105645853979292,
+   1.3284534458861637,
+   3.2845028369679263
+  ]
+ },
+ "polymer_leave_one_study_out": {
+  "min": 3.0354748145400348,
+  "max": 3.905695629126969,
+  "next_best_raw": 2.85893128104137
+ },
+ "multi_rule_pairs": {
+  "pairs": 15,
+  "studies": 6,
+  "by_assigned": {
+   "organic/polymer pillaring": 8,
+   "metal-ion pre-intercalation": 6,
+   "hydration / water content": 1
+  },
+  "combos": {
+   "['organic', 'composite', 'phase']": 6,
+   "['metal', 'defect']": 4,
+   "['organic', 'hydration']": 2,
+   "['metal', 'hydration']": 2,
+   "['hydration', 'phase']": 1
+  }
+ }
+}

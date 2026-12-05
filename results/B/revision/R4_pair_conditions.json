@@ -1,0 +1,68 @@
+{
+ "n_pairs": 78,
+ "temperature": "identical by construction (pairing key)",
+ "electrolyte": "identical by construction",
+ "current": "identical by construction",
+ "mass loading": {
+  "both_reported": 19,
+  "identical": 19,
+  "neither_reported": 53,
+  "one_reported": 6
+ },
+ "lower cut-off": {
+  "both_reported": 43,
+  "identical": 43,
+  "neither_reported": 35,
+  "one_reported": 0
+ },
+ "upper cut-off": {
+  "both_reported": 43,
+  "identical": 42,
+  "neither_reported": 35,
+  "one_reported": 0
+ },
+ "active fraction": {
+  "both_reported": 49,
+  "identical": 49,
+  "neither_reported": 23,
+  "one_reported": 6
+ },
+ "counter electrode": {
+  "identical": 78,
+  "differ": 0
+ },
+ "pairs_with_documented_difference": 1,
+ "studies_with_documented_difference": 1,
+ "excluding_documented_differences": {
+  "pairs": 77,
+  "studies": 32,
+  "ratio": 1.9753620165940151,
+  "lo": 1.6051817490994438,
+  "hi": 2.4274593666917403,
+  "ctrl_rho": -0.6215946656104862,
+  "ctrl_coef": [
+   -0.29072758029648366,
+   6.710545055584062e-05
+  ]
+ },
+ "pairs_with_loading_and_cutoffs_reported_for_both": {
+  "pairs": 11,
+  "studies": 6
+ },
+ "electrolyte_swaps": {
+  "V_low": {
+   "both_reported": 13,
+   "identical": 13
+  },
+  "V_high": {
+   "both_reported": 13,
+   "identical": 13
+  },
+  "loading_mgcm2": {
+   "both_reported": 12,
+   "identical": 12
+  },
+  "counter electrode identical": 32,
+  "n": 39
+ }
+}

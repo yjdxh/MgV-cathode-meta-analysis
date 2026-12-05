@@ -1,0 +1,32 @@
+{
+ "d_interlayer_nm": {
+  "n": 26,
+  "rho": -0.044467254014560045,
+  "minimal_detectable_rho_80pct": 0.5256903151516702
+ },
+ "water_n_per_V": {
+  "n": 46,
+  "rho": -0.06642516956117131,
+  "minimal_detectable_rho_80pct": 0.40301026636269627
+ },
+ "guest_radius_pm": {
+  "n": 40,
+  "rho": -0.1580357012784116,
+  "minimal_detectable_rho_80pct": 0.4305549950505186
+ },
+ "ssa_m2g": {
+  "n": 15,
+  "rho": -0.20930266048628227,
+  "minimal_detectable_rho_80pct": 0.6688990105175066
+ },
+ "log10_Imin": {
+  "n": 54,
+  "rho": 0.0315962702409256,
+  "minimal_detectable_rho_80pct": 0.3733416858166984
+ },
+ "contains_Cl": {
+  "n": 49,
+  "rho": -0.12105003117656304,
+  "minimal_detectable_rho_80pct": 0.3910772907403789
+ }
+}

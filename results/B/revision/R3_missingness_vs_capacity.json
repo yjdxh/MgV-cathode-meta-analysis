@@ -1,0 +1,34 @@
+{
+ "coverage_rate_records_pct": {
+  "d_interlayer_nm": 49.3,
+  "water_n_per_V": 84.4,
+  "guest_x_per_V": 79.5,
+  "guest_radius_pm": 74.9,
+  "guest_charge": 74.9,
+  "ssa_m2g": 24.6,
+  "anneal_T_C": 100.0,
+  "log10_current": 100.0,
+  "contains_Cl": 93.4,
+  "is_aqueous": 94.9,
+  "temperature_C": 100.0,
+  "V_low": 53.2,
+  "V_high": 53.2
+ },
+ "mixed_model_reporting_flags": {
+  "has_d": {
+   "coef": 0.10581769814019304,
+   "se": 0.06371407451886203,
+   "p": 0.0967493228233789
+  },
+  "has_ssa": {
+   "coef": 0.27708739300276786,
+   "se": 0.08385296892324015,
+   "p": 0.0009516517630349975
+  },
+  "has_cut": {
+   "coef": 0.22617851519937487,
+   "se": 0.06221495769059811,
+   "p": 0.00027751056920311847
+  }
+ }
+}

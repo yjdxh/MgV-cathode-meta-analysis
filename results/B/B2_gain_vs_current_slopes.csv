@@ -1,0 +1,8 @@
+ref_id,sample_id,slope,strategy,n
+R012,VO2(B) nanorods (SDS),-0.7351357709650906,morphology / other,3
+R054,Zr-NVO,0.15060374806145593,defect engineering,4
+R059,3D FeVO/CC,0.10762659142147694,conductive compositing,6
+R070,VOP,-0.33398451814572405,organic/polymer pillaring,5
+R090,VS4 nanosheets,-0.7143991696531303,morphology / other,6
+R091,V2O5@VS2,0.6462260067474663,conductive compositing,4
+R120,Mg-FV (Mg-doped FeV3O8),-0.1585996468097531,metal-ion pre-intercalation,4

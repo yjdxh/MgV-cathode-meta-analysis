@@ -1,0 +1,40 @@
+ref_id,sample_id,current_mAg,kind,el_num,el_den,lnR
+R023,C12-VOx-NTs,5.0,solvent/salt,1 M Mg(ClO4)2 in acetonitrile,1 M Mg(TFSI)2 in diglyme,0.706940502692281
+R023,Mg-VOx-NTs,5.0,solvent/salt,1 M Mg(ClO4)2 in acetonitrile,1 M Mg(TFSI)2 in diglyme,0.5639354490799391
+R024,VOPO4,5.0,water (wet/aqueous vs dry),0.1 M Mg(ClO4)2·6H2O in PC,0.1 M Mg(ClO4)2 in PC,0.5452270504833231
+R024,VOPO4·2H2O,5.0,water (wet/aqueous vs dry),0.1 M Mg(ClO4)2·6H2O in PC,0.1 M Mg(ClO4)2 in PC,2.1026086009613705
+R029,pristine VS4@rGO,50.0,solvent/salt,0.25 M APC ([Mg2Cl3]+[AlPh2Cl2]-/THF),0.25 M APC ([Mg2Cl3]+[AlPh2Cl2]-/THF) + 0.25 M [BMP]Cl,1.3217558399823195
+R044,NVO (beta-NaV6O15 nanobelts),10.0,water (wet/aqueous vs dry),"0.5 M Mg(TFSI)2 in DME (as-received, wet)",0.5 M Mg(TFSI)2 in DME (dried salt+solvent),1.171182981502945
+R052,PVO,100.0,chloride (Cl vs Cl-free),0.2 M Mg(CF3SO3)2-MgCl2-AlCl3 in DME,0.3 M Mg(TFSI)2 in AN,-0.8718389693033213
+R052,PVO,500.0,chloride (Cl vs Cl-free),0.2 M Mg(CF3SO3)2-MgCl2-AlCl3 in DME,0.3 M Mg(TFSI)2 in AN,-1.8382794848629478
+R057,NVO (Mn-doped NaV8O20·nH2O),300.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,0.6683571786976209
+R057,NVO (Mn-doped NaV8O20·nH2O),300.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in TEGDME,0.7297472575640608
+R057,NVO (Mn-doped NaV8O20·nH2O),300.0,solvent/salt,1 M Mg(ClO4)2·6H2O in H2O,1 M Mg(ClO4)2·6H2O in TEGDME,0.06139007886643983
+R057,NVO (Mn-doped NaV8O20·nH2O),500.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,1.0211048798129239
+R057,NVO (Mn-doped NaV8O20·nH2O),500.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in TEGDME,1.2934982597496145
+R057,NVO (Mn-doped NaV8O20·nH2O),500.0,solvent/salt,1 M Mg(ClO4)2·6H2O in H2O,1 M Mg(ClO4)2·6H2O in TEGDME,0.27239337993669055
+R057,NVO (Mn-doped NaV8O20·nH2O),800.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,1.037040248495635
+R057,NVO (Mn-doped NaV8O20·nH2O),1000.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,0.9875001512738657
+R057,NVO (Mn-doped NaV8O20·nH2O),1500.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,0.8682965754619059
+R057,NVO (Mn-doped NaV8O20·nH2O),2000.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,0.6955253029649128
+R057,NVO (Mn-doped NaV8O20·nH2O),2500.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,0.5726430547892011
+R057,NVO (Mn-doped NaV8O20·nH2O),3000.0,solvent/salt,1 M Mg(ClO4)2·6H2O in TEGDME/H2O 0.8:0.2 (v/v),1 M Mg(ClO4)2·6H2O in H2O,0.43396932346186207
+R070,VOP,100.0,water (wet/aqueous vs dry),0.3 M Mg(TFSI)2 in acetonitrile + 3 M H2O,0.3 M Mg(TFSI)2 in acetonitrile,0.6642309856286508
+R070,pristine V2O5,100.0,water (wet/aqueous vs dry),0.3 M Mg(TFSI)2 in acetonitrile + 3 M H2O,0.3 M Mg(TFSI)2 in acetonitrile,-0.12761112459264598
+R073,VO2(B),20.0,water (wet/aqueous vs dry),"0.5 M Mg(ClO4)2 in acetonitrile, 650 ppm H2O (wet)","0.5 M Mg(ClO4)2 in acetonitrile, 40 ppm H2O (dry)",1.601501362838364
+R083,CaVOnH,50.0,solvent/salt,0.8 m Mg(TFSI)2–65%PEG-20%DMSO-15%H2O,0.8 m Mg(TFSI)2–85%PEG-15%H2O,0.0425596144187959
+R083,CaVOnH,100.0,solvent/salt,0.8 m Mg(TFSI)2–65%PEG-20%DMSO-15%H2O,0.8 m Mg(TFSI)2–85%PEG-15%H2O,0.02871010588243136
+R083,CaVOnH,200.0,solvent/salt,0.8 m Mg(TFSI)2–65%PEG-20%DMSO-15%H2O,0.8 m Mg(TFSI)2–85%PEG-15%H2O,0.06174800706844703
+R083,CaVOnH,500.0,solvent/salt,0.8 m Mg(TFSI)2–65%PEG-20%DMSO-15%H2O,0.8 m Mg(TFSI)2–85%PEG-15%H2O,0.37037378829689427
+R083,CaVOnH,1000.0,solvent/salt,0.8 m Mg(TFSI)2–65%PEG-20%DMSO-15%H2O,0.8 m Mg(TFSI)2–85%PEG-15%H2O,0.9114007465799633
+R084,L-V2O5,100.0,solvent/salt,0.3 M Mg(TFSI)2/AN (118 ppm H2O),magnesium trifluoromethanesulfonate based salts (MTB),0.6482323746284042
+R084,L-V2O5,200.0,solvent/salt,0.3 M Mg(TFSI)2/AN (118 ppm H2O),magnesium trifluoromethanesulfonate based salts (MTB),0.7503305516605863
+R084,L-V2O5,500.0,solvent/salt,0.3 M Mg(TFSI)2/AN (118 ppm H2O),magnesium trifluoromethanesulfonate based salts (MTB),0.8324929764455362
+R084,L-V2O5,1000.0,solvent/salt,0.3 M Mg(TFSI)2/AN (118 ppm H2O),magnesium trifluoromethanesulfonate based salts (MTB),0.9446390868784101
+R102,d-MgNVO,50.0,solvent/salt,,1.5 M Mg(TFSI)2-AN/PEG,0.8339197344410275
+R105,micron-sized VS4,50.0,solvent/salt,0.3 M Mg[B(hfip)4]2·3DME in DME,0.5 M Mg[B(hfip)4]2·3DME in DME,0.6466271649250525
+R105,micron-sized VS4,50.0,solvent/salt,0.3 M Mg[B(hfip)4]2·3DME in DME,0.7 M Mg[B(hfip)4]2·3DME in DME,0.6466271649250525
+R105,micron-sized VS4,50.0,solvent/salt,0.5 M Mg[B(hfip)4]2·3DME in DME,0.7 M Mg[B(hfip)4]2·3DME in DME,0.0
+R108,MgVOnH,1000.0,solvent/salt,0.8 m Mg(TFSI)2–65% PEG–20% DMSO–15% H2O,0.8 m Mg(TFSI)2–85% PEG–15% H2O,0.6380874033769178
+R117,Al-VO2(B),200.0,solvent/salt,APC + p-iodoaniline (C6H6IN-APC),APC (all-phenyl complex),0.17714019805195697
+R117,VO2(B),200.0,solvent/salt,APC + p-iodoaniline (C6H6IN-APC),APC (all-phenyl complex),0.11152127443240721

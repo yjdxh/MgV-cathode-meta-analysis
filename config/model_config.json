@@ -1,0 +1,91 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_splits": 5,
+  "bayes_n_iter": 20,
+  "time_split_year": 2025,
+  "tasks": {
+    "capacity": {
+      "target": "capacity_mAhg",
+      "record_type": [
+        "rate",
+        "cycling"
+      ],
+      "log_target": false
+    },
+    "retention": {
+      "target": "retention_pct",
+      "record_type": [
+        "cycling"
+      ],
+      "log_target": false
+    }
+  },
+  "structure_features": [
+    "d_interlayer_nm",
+    "water_n_per_V",
+    "guest_x_per_V",
+    "guest_radius_pm",
+    "guest_charge",
+    "ssa_m2g"
+  ],
+  "synthesis_features": [
+    "anneal_T_C"
+  ],
+  "test_features": [
+    "log10_current",
+    "contains_Cl",
+    "is_aqueous",
+    "temperature_C",
+    "V_low",
+    "V_high"
+  ],
+  "retention_extra_features": [
+    "log10_cycles"
+  ],
+  "categorical_onehot": [
+    "host_family",
+    "electrolyte_class"
+  ],
+  "window_features": [
+    "d_interlayer_nm",
+    "water_n_per_V",
+    "guest_radius_pm",
+    "ssa_m2g"
+  ],
+  "design_space": {
+    "d_interlayer_nm": [
+      0.43,
+      1.6
+    ],
+    "water_n_per_V": [
+      0.0,
+      1.2
+    ],
+    "guest_x_per_V": [
+      0.0,
+      0.4
+    ],
+    "guest_species": [
+      "none",
+      "H2O_only",
+      "Li+",
+      "Na+",
+      "K+",
+      "NH4+",
+      "Mg2+",
+      "Ca2+",
+      "Mn2+",
+      "Al3+",
+      "Cu2+"
+    ],
+    "anneal_T_C": [
+      0,
+      400
+    ]
+  },
+  "exclude_systems": [
+    "hybrid_Mg_Li",
+    "hybrid_Mg_Na"
+  ]
+}

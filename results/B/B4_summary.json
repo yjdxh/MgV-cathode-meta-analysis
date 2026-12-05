@@ -1,0 +1,157 @@
+{
+ "papers_per_year": {
+  "2015": 2,
+  "2016": 5,
+  "2017": 3,
+  "2018": 6,
+  "2019": 9,
+  "2020": 10,
+  "2021": 5,
+  "2022": 10,
+  "2023": 6,
+  "2024": 14,
+  "2025": 6,
+  "2026": 10
+ },
+ "coverage_rate_rows_pct": {
+  "d_interlayer_nm": 49.3,
+  "water_n_per_V": 84.4,
+  "guest_x_per_V": 79.5,
+  "ssa_m2g": 24.6,
+  "v4_fraction": 16.8,
+  "anneal_T_C": 100.0,
+  "loading_mgcm2": 31.5,
+  "active_wt_pct": 68.0,
+  "V_low": 53.2,
+  "V_high": 53.2,
+  "contains_Cl": 93.4,
+  "electrolyte_class": 95.1
+ },
+ "coverage_papers_pct": {
+  "d_interlayer_nm": 50.0,
+  "water_n_per_V": 88.2,
+  "guest_x_per_V": 88.2,
+  "ssa_m2g": 20.6,
+  "v4_fraction": 17.6,
+  "anneal_T_C": 100.0,
+  "loading_mgcm2": 35.3,
+  "active_wt_pct": 72.1,
+  "V_low": 57.4,
+  "V_high": 57.4,
+  "contains_Cl": 95.6,
+  "electrolyte_class": 97.1
+ },
+ "value_origin": {
+  "text": 645,
+  "table": 34
+ },
+ "confidence_papers": {
+  "medium": 57,
+  "high": 18,
+  "low": 11
+ },
+ "anode": {
+  "activated_carbon": 203,
+  "Mg_metal": 99,
+  "other": 84
+ },
+ "trend": {
+  "cap_50_200_vs_year_paper": [
+   -0.20303668184529536,
+   0.18100540979692692,
+   45
+  ],
+  "gain_vs_year_paper": [
+   -0.15211852364746642,
+   0.4059007789010213,
+   32
+  ],
+  "ctrl_vs_year_paper": [
+   0.12238263627986831,
+   0.5045983031564923,
+   32
+  ]
+ },
+ "electrolyte_swaps": {
+  "n": 39,
+  "papers": 14,
+  "median_abs_fold": 1.9510294936004455,
+  "max_abs_fold": 8.187500000000002,
+  "chloride (Cl vs Cl-free)": {
+   "papers": 1,
+   "pairs": 2,
+   "ratio": 0.2579320174383838,
+   "lo": null,
+   "hi": null
+  },
+  "solvent/salt": {
+   "papers": 9,
+   "pairs": 31,
+   "ratio": 1.9052715305567551,
+   "lo": 1.5635478918133934,
+   "hi": 2.3595012993411038
+  },
+  "water (wet/aqueous vs dry)": {
+   "papers": 4,
+   "pairs": 6,
+   "ratio": 2.977928799502527,
+   "lo": 1.7026943434265238,
+   "hi": 4.454530942516405
+  }
+ },
+ "icc_normalised": {
+  "records_universal_b": {
+   "ICC": 0.7481403017565172,
+   "var_paper": 0.15217361273061517,
+   "var_resid": 0.051228893956078686,
+   "n": 410,
+   "papers": 68
+  },
+  "series_mean_universal_b": {
+   "ICC": 0.5701282350913041,
+   "var_paper": 0.1374771972365952,
+   "var_resid": 0.10365661928904787,
+   "n": 149,
+   "papers": 68
+  },
+  "series_own_fit": {
+   "ICC": 0.4158191986292141,
+   "var_paper": 0.046649915707547,
+   "var_resid": 0.06553806373479884,
+   "n": 54,
+   "papers": 43
+  }
+ },
+ "retention_by_strategy": {
+  "conductive compositing": {
+   "pairs": 7,
+   "papers": 5,
+   "median": 25.0
+  },
+  "hydration / water content": {
+   "pairs": 1,
+   "papers": 1,
+   "median": 12.5
+  },
+  "metal-ion pre-intercalation": {
+   "pairs": 7,
+   "papers": 3,
+   "median": 0.0
+  },
+  "morphology / other": {
+   "pairs": 3,
+   "papers": 2,
+   "median": 37.4
+  },
+  "organic/polymer pillaring": {
+   "pairs": 3,
+   "papers": 2,
+   "median": 36.7
+  },
+  "unmatched": {
+   "pairs": 1,
+   "papers": 1,
+   "median": 10.0
+  }
+ }
+}

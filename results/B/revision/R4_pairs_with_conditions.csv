@@ -1,0 +1,79 @@
+ref_id,current_mAg,electrolyte_formula,temperature_C,sample_id,capacity_mAhg,loading_mgcm2,V_low,V_high,active_wt_pct,anode,cycle_no,capacity_mAhg_c,loading_mgcm2_c,V_low_c,V_high_c,active_wt_pct_c,anode_c,cycle_no_c,lnRR,strategy
+R003,100.0,0.5 M Mg(TFSI)2 in acetonitrile,25,VOG-1,280.0,1.0,1.6,3.4,60.0,activated_carbon,3.0,210.0,1.0,1.6,3.4,60.0,activated_carbon,,0.2876820724517808,conductive compositing
+R011,10.0,0.5 M Mg(ClO4)2 in acetonitrile,25,V2O5-PEO-1,100.3,2.4,1.0,3.0,80.0,other,,19.0,2.4,1.0,3.0,80.0,other,,1.6637267158014493,organic/polymer pillaring
+R011,10.0,0.5 M Mg(ClO4)2 in acetonitrile,25,V2O5-PEO-2,53.7,2.4,1.0,3.0,80.0,other,,19.0,2.4,1.0,3.0,80.0,other,,1.0389740223483783,organic/polymer pillaring
+R012,25.0,1 M Mg(ClO4)2/AN,20,VO2(B) nanorods (SDS),381.0,,,,80.0,other,5.0,239.0,,,,80.0,other,5.0,0.4663358231951903,morphology / other
+R012,50.0,1 M Mg(ClO4)2/AN,20,VO2(B) nanorods (SDS),370.0,,,,80.0,other,1.0,337.0,,,,80.0,other,1.0,0.0934200752859083,morphology / other
+R012,100.0,1 M Mg(ClO4)2/AN,20,VO2(B) nanorods (SDS),341.0,,,,80.0,other,1.0,333.0,,,,80.0,other,1.0,0.0237399873030728,morphology / other
+R021,200.0,APC (all-phenyl complex) in THF,25,PA-VOPO4,220.0,,,,,Mg_metal,,170.0,,,,,Mg_metal,,0.2578291093020998,organic/polymer pillaring
+R023,5.0,1 M Mg(TFSI)2 in diglyme,25,Mg-VOx-NTs,33.0,3.0,,,80.0,Mg_metal,1.0,72.0,3.0,,,80.0,Mg_metal,1.0,-0.7801585575495751,metal-ion pre-intercalation
+R023,5.0,1 M Mg(ClO4)2 in acetonitrile,25,Mg-VOx-NTs,58.0,3.0,,,80.0,Mg_metal,1.0,146.0,3.0,,,80.0,Mg_metal,1.0,-0.9231636111619173,metal-ion pre-intercalation
+R024,5.0,0.1 M Mg(ClO4)2 in PC,25,VOPO4·2H2O,11.2,,,,,activated_carbon,,8.0,,,,,activated_carbon,,0.3364722366212129,hydration / water content
+R024,5.0,0.1 M Mg(ClO4)2·6H2O in PC,25,VOPO4·2H2O,91.7,,,,,activated_carbon,,13.8,,,,,activated_carbon,,1.89385378709926,hydration / water content
+R029,50.0,0.25 M APC ([Mg2Cl3]+[AlPh2Cl2]-/THF) + 0.25 M [BMP]Cl,25,expanded VS4@rGO,268.3,,0.2,2.0,70.0,Mg_metal,,40.0,,0.2,2.0,70.0,Mg_metal,2.0,1.9032263033176424,organic/polymer pillaring
+R033,100.0,Mg(HMDS)2-4MgCl2/2THF-PP14TFSI (THF:PP14TFSI 2:1 v/v),25,expanded VS2,245.0,,0.2,2.2,,Mg_metal,10.0,30.0,,0.2,2.2,,Mg_metal,,2.1000608288825715,organic/polymer pillaring
+R033,100.0,Mg(HMDS)2-4MgCl2/2THF-PP14TFSI (THF:PP14TFSI 2:1 v/v),25,expanded VS2,249.0,,0.2,2.2,,Mg_metal,,30.0,,0.2,2.2,,Mg_metal,,2.1162555148025524,organic/polymer pillaring
+R033,1000.0,Mg(HMDS)2-4MgCl2/2THF-PP14TFSI (THF:PP14TFSI 2:1 v/v),25,expanded VS2,140.0,,0.2,2.2,,Mg_metal,,22.0,,0.2,2.2,,Mg_metal,,1.8505999692509885,organic/polymer pillaring
+R036,100.0,0.3 M Mg(TFSI)2 in acetonitrile,25,Mg0.3V2O5·1.1H2O,162.0,5.0,1.4,3.4,70.0,activated_carbon,,114.0,5.0,1.4,3.4,70.0,activated_carbon,,0.3513978868378886,metal-ion pre-intercalation
+R038,18.0,0.1 M Mg(ClO4)2·6H2O in propylene carbonate,25,"amorphous V2O5 (120 °C, 0.5 h dried)",125.0,,,,100.0,activated_carbon,,30.0,,,,100.0,activated_carbon,,1.4271163556401458,hydration / water content
+R039,15.0,"0.5 M Mg(TFSI)2 in PY14TFSI (ionic liquid, ~43 ppm H2O)",110,Nano ζ-V2O5,103.0,,,,60.0,activated_carbon,1.0,114.0,,,,60.0,activated_carbon,1.0,-0.1014694601648596,metal-ion pre-intercalation
+R039,15.0,"0.5 M Mg(TFSI)2 in PY14TFSI (ionic liquid, ~43 ppm H2O)",110,Nano ζ-V2O5,130.0,,,,60.0,activated_carbon,,114.0,,,,60.0,activated_carbon,1.0,0.1313360020610869,metal-ion pre-intercalation
+R047,50.0,0.5 M Mg(TFSI)2 in DME,25,Na2V6O16·1.63H2O,175.0,1.5,1.4,3.7,70.0,activated_carbon,,40.0,1.5,1.4,3.7,70.0,activated_carbon,,1.4759065198095778,hydration / water content
+R047,50.0,0.5 M Mg(TFSI)2 in DME,25,Na2V6O16·1.63H2O,145.0,1.5,1.4,3.7,70.0,activated_carbon,,40.0,1.5,1.4,3.7,70.0,activated_carbon,,1.2878542883066382,hydration / water content
+R048,9.6,1.5 M Mg(NO3)2·6H2O in acetonitrile:TEGDME 2:1,20,4 h,1.5,,0.1,2.5,75.0,Mg_metal,1.0,1.4,,0.1,2.5,75.0,Mg_metal,1.0,0.0689928714869514,morphology / other
+R048,9.6,1.5 M Mg(NO3)2·6H2O in acetonitrile:TEGDME 2:1,55,4 h,13.0,,0.1,2.5,75.0,Mg_metal,1.0,9.0,,0.1,2.5,75.0,Mg_metal,1.0,0.3677247801253173,morphology / other
+R048,9.6,1.5 M Mg(NO3)2·6H2O in acetonitrile:TEGDME 2:1,20,6 h,13.0,,0.1,2.5,75.0,Mg_metal,1.0,1.4,,0.1,2.5,75.0,Mg_metal,1.0,2.228477120840324,morphology / other
+R048,9.6,1.5 M Mg(NO3)2·6H2O in acetonitrile:TEGDME 2:1,55,6 h,15.0,,0.1,2.5,75.0,Mg_metal,1.0,9.0,,0.1,2.5,75.0,Mg_metal,1.0,0.5108256237659907,morphology / other
+R048,9.6,1.5 M Mg(NO3)2·6H2O in acetonitrile:TEGDME 2:1,20,12 h,15.0,,0.1,2.5,75.0,Mg_metal,1.0,1.4,,0.1,2.5,75.0,Mg_metal,1.0,2.371577964480997,phase change
+R048,9.6,1.5 M Mg(NO3)2·6H2O in acetonitrile:TEGDME 2:1,55,12 h,86.0,,0.1,2.5,75.0,Mg_metal,1.0,9.0,,0.1,2.5,75.0,Mg_metal,1.0,2.257122718917288,phase change
+R052,100.0,0.3 M Mg(TFSI)2 in AN,25,PVO,275.0,,1.2,3.4,60.0,activated_carbon,,145.0,,1.2,3.4,60.0,activated_carbon,,0.6400373552459969,organic/polymer pillaring
+R054,40.0,0.5 M Mg(ClO4)2 in acetonitrile,20,Zr-NVO,300.0,1.5,1.8,3.4,80.0,activated_carbon,,200.0,1.5,1.8,3.4,80.0,activated_carbon,,0.4054651081081644,defect engineering
+R054,100.0,0.5 M Mg(ClO4)2 in acetonitrile,20,Zr-NVO,240.0,1.5,1.8,3.4,80.0,activated_carbon,,150.0,1.5,1.8,3.4,80.0,activated_carbon,,0.4700036292457356,defect engineering
+R054,200.0,0.5 M Mg(ClO4)2 in acetonitrile,20,Zr-NVO,207.0,1.5,1.8,3.4,80.0,activated_carbon,,125.0,1.5,1.8,3.4,80.0,activated_carbon,,0.504405055963068,defect engineering
+R054,400.0,0.5 M Mg(ClO4)2 in acetonitrile,20,Zr-NVO,175.0,1.5,1.8,3.4,80.0,activated_carbon,,100.0,1.5,1.8,3.4,80.0,activated_carbon,,0.5596157879354227,defect engineering
+R059,50.0,0.3 M Mg(TFSI)2 in acetonitrile,25,3D FeVO/CC,298.0,,1.4,3.6,,activated_carbon,,161.0,1.5,1.4,3.6,60.0,activated_carbon,,0.6156891215209415,conductive compositing
+R059,100.0,0.3 M Mg(TFSI)2 in acetonitrile,25,3D FeVO/CC,277.0,,1.4,3.6,,activated_carbon,,127.0,1.5,1.4,3.6,60.0,activated_carbon,,0.7798304197287473,conductive compositing
+R059,200.0,0.3 M Mg(TFSI)2 in acetonitrile,25,3D FeVO/CC,229.0,,1.4,3.6,,activated_carbon,,100.0,1.5,1.4,3.6,60.0,activated_carbon,,0.8285518175661483,conductive compositing
+R059,500.0,0.3 M Mg(TFSI)2 in acetonitrile,25,3D FeVO/CC,178.0,,1.4,3.6,,activated_carbon,,84.0,1.5,1.4,3.6,60.0,activated_carbon,,0.7509667514487716,conductive compositing
+R059,1000.0,0.3 M Mg(TFSI)2 in acetonitrile,25,3D FeVO/CC,144.0,,1.4,3.6,,activated_carbon,,65.0,1.5,1.4,3.6,60.0,activated_carbon,,0.7954260296803636,conductive compositing
+R059,2000.0,0.3 M Mg(TFSI)2 in acetonitrile,25,3D FeVO/CC,120.0,,1.4,3.6,,activated_carbon,,50.0,1.5,1.4,3.6,60.0,activated_carbon,,0.8754687373538999,conductive compositing
+R061,50.0,0.5 M Mg(TFSI)2 in DME,25,VO2(R)-VS4,554.0,,0.0,2.5,70.0,Mg_metal,,400.0,,0.0,2.5,70.0,Mg_metal,,0.3257001396393018,phase change
+R066,100.0,0.3 M Mg(TFSI)2 in acetonitrile,25,HAlVO,165.0,,,,60.0,other,,125.0,,,,60.0,other,1.0,0.2776317365982795,hydration / water content
+R070,100.0,0.3 M Mg(TFSI)2 in acetonitrile + 3 M H2O,25,VOP,320.4,,,,60.0,activated_carbon,,72.0,,,,60.0,activated_carbon,,1.4929040961781488,organic/polymer pillaring
+R070,200.0,0.3 M Mg(TFSI)2 in acetonitrile + 3 M H2O,25,VOP,271.2,,,,60.0,activated_carbon,,66.9,,,,60.0,activated_carbon,,1.3996575889320575,organic/polymer pillaring
+R070,500.0,0.3 M Mg(TFSI)2 in acetonitrile + 3 M H2O,25,VOP,219.6,,,,60.0,activated_carbon,,57.9,,,,60.0,activated_carbon,,1.333090325056426,organic/polymer pillaring
+R070,1000.0,0.3 M Mg(TFSI)2 in acetonitrile + 3 M H2O,25,VOP,172.3,,,,60.0,activated_carbon,,49.6,,,,60.0,activated_carbon,,1.2452463098030022,organic/polymer pillaring
+R070,2000.0,0.3 M Mg(TFSI)2 in acetonitrile + 3 M H2O,25,VOP,117.5,,,,60.0,activated_carbon,,42.7,,,,60.0,activated_carbon,,1.0122394133496346,organic/polymer pillaring
+R070,100.0,0.3 M Mg(TFSI)2 in acetonitrile,25,VOP,164.9,,,,60.0,activated_carbon,,81.8,,,,60.0,activated_carbon,,0.7010619859568519,organic/polymer pillaring
+R079,2.0,0.5 m Mg(TFSI)2 + 1 m diglyme in TTE,50,ε-LixVOPO4 (Li-precycled),80.0,3.0,,,70.0,activated_carbon,,50.0,3.0,,,70.0,activated_carbon,,0.4700036292457356,metal-ion pre-intercalation
+R079,2.0,0.5 m Mg(TFSI)2 + 1 m diglyme in TTE,50,ε-Li0VOPO4,59.0,3.0,,,70.0,activated_carbon,1.0,50.0,3.0,,,70.0,activated_carbon,,0.1655144384775733,morphology / other
+R079,2.0,0.5 m Mg(TFSI)2 + 1 m diglyme in TTE,50,ε-Li0.2VOPO4,87.0,3.0,,,70.0,activated_carbon,,50.0,3.0,,,70.0,activated_carbon,,0.5538851132264376,metal-ion pre-intercalation
+R079,2.0,0.5 m Mg(TFSI)2 + 1 m diglyme in TTE,50,ε-VOPO4 (Na-precycled),89.0,3.0,,,70.0,activated_carbon,1.0,50.0,3.0,,,70.0,activated_carbon,,0.5766133643039938,metal-ion pre-intercalation
+R085,200.0,0.3 M Mg(TFSI)2 in ACN/H2O (molar 1:0.15),25,V2O3@C,381.0,,1.4,3.4,70.0,activated_carbon,,203.2,,1.4,3.4,70.0,activated_carbon,,0.6286086594223741,conductive compositing
+R085,200.0,0.3 M Mg(TFSI)2 in ACN/H2O (molar 1:0.15),25,V2O3@C (non-hydrated window),213.9,,1.4,2.9,70.0,activated_carbon,,203.2,,1.4,3.4,70.0,activated_carbon,,0.0513179003840331,conductive compositing
+R090,100.0,not stated in main text (likely SI),25,VS4 nanosheets,759.0,,,,,,,272.0,,,,,,,1.0261997110996326,morphology / other
+R090,200.0,not stated in main text (likely SI),25,VS4 nanosheets,675.0,,,,,,,230.0,,,,,,,1.0766333819493346,morphology / other
+R090,300.0,not stated in main text (likely SI),25,VS4 nanosheets,600.0,,,,,,,224.0,,,,,,,0.9852836033611064,morphology / other
+R090,500.0,not stated in main text (likely SI),25,VS4 nanosheets,490.0,,,,,,,215.0,,,,,,,0.8237673629770095,morphology / other
+R090,800.0,not stated in main text (likely SI),25,VS4 nanosheets,350.0,,,,,,,204.0,,,,,,,0.5398131606392429,morphology / other
+R090,1000.0,not stated in main text (likely SI),25,VS4 nanosheets,274.0,,,,,,,200.0,,,,,,,0.3148107398400336,morphology / other
+R091,10.0,0.2 m Mg(TFSI)2 + 0.2 m MgCl2 in DME,25,V2O5@VS2,240.0,,,,,Mg_metal,,200.0,,,,,Mg_metal,,0.1823215567939546,conductive compositing
+R091,30.0,0.2 m Mg(TFSI)2 + 0.2 m MgCl2 in DME,25,V2O5@VS2,176.0,,,,,Mg_metal,,100.0,,,,,Mg_metal,,0.5653138090500605,conductive compositing
+R091,50.0,0.2 m Mg(TFSI)2 + 0.2 m MgCl2 in DME,25,V2O5@VS2,145.0,,,,,Mg_metal,,70.0,,,,,Mg_metal,,0.7282385003712155,conductive compositing
+R091,80.0,0.2 m Mg(TFSI)2 + 0.2 m MgCl2 in DME,25,V2O5@VS2,110.0,,,,,Mg_metal,,53.0,,,,,Mg_metal,,0.7301884522402944,conductive compositing
+R092,50.0,0.5 M Mg(TFSI)2 in AN,25,V2O5-PAN,143.2,1.0,1.6,3.4,80.0,activated_carbon,,40.0,1.0,1.6,3.4,80.0,activated_carbon,,1.2753628004126087,organic/polymer pillaring
+R096,50.0,0.5 M Mg(TFSI)2/AN,25,PD-VOPO4,126.0,,,,50.0,activated_carbon,,40.0,,,,50.0,activated_carbon,2.0,1.1474024528375415,organic/polymer pillaring
+R100,50.0,4 M MgCl2 (aq),25,VOX,510.0,1.1,,,,other,1.0,301.6,1.1,,,,other,,0.5253090895845703,morphology / other
+R100,5000.0,4 M MgCl2 (aq),25,VOX,195.5,1.1,,,,other,,131.8,1.1,,,,other,,0.3942747573570135,morphology / other
+R102,50.0,,25,d-MgNVO,198.0,,1.0,4.0,,,,122.0,,1.0,4.0,,,,0.4842459859612787,metal-ion pre-intercalation
+R102,3000.0,,25,d-MgNVO,73.0,,1.0,4.0,,,,30.0,,1.0,4.0,,,,0.8892620594862357,metal-ion pre-intercalation
+R110,50.0,2 M MgCl2 (aq),25,KVOC,225.01,,1.9,3.6,70.0,other,1.0,175.0,,1.9,3.6,70.0,other,1.0,0.2513588717377255,conductive compositing
+R111,200.0,1 M Mg(ClO4)2 in acetonitrile,25,V2O5/rGO,167.0,,1.43,3.73,63.6,activated_carbon,,134.0,,1.43,3.73,63.6,activated_carbon,,0.2201540124658436,conductive compositing
+R111,5000.0,1 M Mg(ClO4)2 in acetonitrile,25,V2O5/rGO,73.0,,1.43,3.73,63.6,activated_carbon,,62.0,,1.43,3.73,63.6,activated_carbon,,0.1633250561032996,conductive compositing
+R117,200.0,APC (all-phenyl complex),25,Al-VO2(B),258.0,,0.01,2.0,,Mg_metal,1.0,178.0,,0.01,2.0,,Mg_metal,1.0,0.3711760346295322,metal-ion pre-intercalation
+R118,100.0,not stated in main text (see SI),25,ANVO,194.0,,0.01,2.0,,Mg_metal,,136.0,,0.01,2.0,,Mg_metal,,0.3552032733272761,metal-ion pre-intercalation
+R118,500.0,not stated in main text (see SI),25,ANVO,109.0,,0.01,2.0,,Mg_metal,,78.0,,0.01,2.0,,Mg_metal,,0.3346390555395519,metal-ion pre-intercalation
+R120,200.0,1 M Mg(ClO4)2 in acetonitrile,25,Mg-FV (Mg-doped FeV3O8),104.0,,1.53,4.03,70.0,activated_carbon,,71.0,,1.53,4.03,70.0,activated_carbon,2.0,0.3817110221000572,metal-ion pre-intercalation
+R120,500.0,1 M Mg(ClO4)2 in acetonitrile,25,Mg-FV (Mg-doped FeV3O8),61.0,,1.53,4.03,70.0,activated_carbon,,58.0,,1.53,4.03,70.0,activated_carbon,2.0,0.0504308536268919,metal-ion pre-intercalation
+R120,1000.0,1 M Mg(ClO4)2 in acetonitrile,25,Mg-FV (Mg-doped FeV3O8),54.0,,1.53,4.03,70.0,activated_carbon,,50.0,,1.53,4.03,70.0,activated_carbon,2.0,0.0769610411361284,metal-ion pre-intercalation
+R120,2000.0,1 M Mg(ClO4)2 in acetonitrile,25,Mg-FV (Mg-doped FeV3O8),35.0,,1.53,4.03,70.0,activated_carbon,,28.0,,1.53,4.03,70.0,activated_carbon,2.0,0.2231435513142097,metal-ion pre-intercalation
